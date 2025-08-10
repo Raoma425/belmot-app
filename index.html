@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ベルモット</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">ベルモット</div>
+    <nav>
+      <button id="seatManageBtn">席管理</button>
+      <button id="historyBtn">履歴</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="seat-grid" id="seatGrid"></section>
+  </main>
+
+  <footer>
+    <button id="productRegisterBtn">商品登録</button>
+  </footer>
+
+  <!-- キャスト入力ポップアップ -->
+  <div class="modal" id="castModal">
+    <div class="modal-content">
+      <h3>キャスト設定</h3>
+      <label>キャスト名: <input type="text" id="castNameInput"></label>
+      <div>
+        <label><input type="radio" name="castType" value="free" checked> フリー（30円）</label>
+        <label><input type="radio" name="castType" value="nominate"> 指名（100円）</label>
+      </div>
+      <button id="castOkBtn">OK</button>
+      <button id="castCancelBtn">キャンセル</button>
+    </div>
+  </div>
+
+  <!-- 席詳細ポップアップ -->
+  <div class="modal" id="seatDetailModal">
+    <div class="modal-content">
+      <h3 id="seatDetailTitle"></h3>
+      <p>残り時間: <span id="remainingTime"></span></p>
+      <p>合計金額: <span id="totalPrice"></span>円</p>
+      <button id="extendBtn">延長（10分）</button>
+      <button id="addProductBtn">商品購入</button>
+      <button id="resetSeatBtn" style="margin-left:10px; background:#f44; color:#fff;">リセット</button>
+      <button id="closeDetailBtn">閉じる</button>
+    </div>
+  </div>
+
+<!-- 商品購入モーダル -->
+<div class="modal" id="purchaseModal" style="display:none;">
+  <div class="modal-content">
+  <style>
+  #productListContainer {
+    max-height: 300px;
+    overflow-y: auto;
+  }
+</style>
+
+    <h3>商品購入</h3>
+    <div id="productListContainer"></div>
+    <button id="purchaseConfirmBtn">購入確定</button>
+    <button id="purchaseCancelBtn">キャンセル</button>
+  </div>
+</div>
+
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore.js"></script>
+  <script type="module" src="app.js"></script>
+
+</body>
+</html>

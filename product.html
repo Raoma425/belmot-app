@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>商品登録</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>商品登録ページ</h1>
+  <p id="seatInfo"></p>
+
+  <form id="productForm">
+    <label>
+      商品名:
+      <input type="text" id="productName" required>
+    </label>
+    <br><br>
+    <label>
+      価格(円):
+      <input type="number" id="productPrice" required>
+    </label>
+    <br><br>
+    <button type="submit">登録</button>
+  </form>
+
+  <br>
+  <button id="backButton">座席管理に戻る</button>
+
+  <script type="module" src="product.js"></script>
+</body>
+</html>

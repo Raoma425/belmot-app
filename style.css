@@ -1,0 +1,80 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 15px;
+  background: #222;
+  color: white;
+}
+
+header .logo {
+  font-size: 1.5em;
+}
+
+nav button {
+  margin-left: 10px;
+  padding: 5px 10px;
+}
+
+main {
+  padding: 10px;
+}
+
+.seat-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+}
+
+.seat-card {
+  background: #f0f0f0;
+  border: 2px solid #ccc;
+  padding: 20px;
+  text-align: center;
+  cursor: pointer;
+  min-height: 100px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.seat-card.yellow {
+  border-color: gold;
+}
+
+.seat-card.red {
+  border-color: red;
+}
+
+footer {
+  position: fixed;
+  bottom: 10px;
+  left: 10px;
+}
+
+footer button {
+  padding: 10px 15px;
+}
+
+/* モーダル */
+.modal {
+  display: none;
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.5);
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background: white;
+  padding: 20px;
+  width: 300px;
+  border-radius: 5px;
+}
